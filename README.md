@@ -16,7 +16,7 @@
 
 **[⬇️ حمّله مجاناً من Microsoft Store](https://apps.microsoft.com/detail/9N7RQQ1KJ36P)**
 
-**عندك فكرة أو مشروع؟** [tammam.apps@outlook.com](mailto:tammam.apps@outlook.com)
+**مهتم بـ:** التجارة الإلكترونية · التعليم الإلكتروني · تطبيقات الجوال — **للمراسلة كلّمني:** tammam.apps@outlook.com
 
 </div>
 
@@ -38,4 +38,4 @@ An Arabic desktop calendar for Windows that puts your city's landmark behind you
 
 **[⬇️ Free on Microsoft Store](https://apps.microsoft.com/detail/9N7RQQ1KJ36P)**
 
-**Have an idea or a project?** [tammam.apps@outlook.com](mailto:tammam.apps@outlook.com)
+**Interests:** e-commerce · e-learning · mobile apps — **Get in touch:** tammam.apps@outlook.com
