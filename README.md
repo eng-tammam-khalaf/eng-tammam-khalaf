@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# المهندس تمّام
+# المهندس تمّام خلف
 
 **أحوّل العمل اليومي للمتاجر والمدارس إلى برمجيات سهلة، بمساعدة الذكاء الاصطناعي.**
 
@@ -22,7 +22,7 @@
 
 ---
 
-# Eng. Tammam
+# Eng. Tammam Khalaf
 
 **I turn the daily work of shops and schools into simple software, with the help of AI.**
 
