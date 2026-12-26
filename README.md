@@ -2,7 +2,7 @@
 
 # المهندس تمّام خلف
 
-**أحوّل العمل اليومي للمتاجر والمدارس إلى برمجيات سهلة، بمساعدة الذكاء الاصطناعي.**
+**أحوّل العمل اليومي المتعب إلى برمجيات سهلة، بمساعدة الذكاء الاصطناعي.**
 
 🛒 **للمتاجر:** متجر إلكتروني ونقطة بيع بمخزون واحد وفواتير واحدة.
 
@@ -24,7 +24,7 @@
 
 # Eng. Tammam Khalaf
 
-**I turn the daily work of shops and schools into simple software, with the help of AI.**
+**I turn tedious daily work into simple software, with the help of AI.**
 
 🛒 **For shops:** an online store and point of sale sharing one inventory and one set of invoices.
 
