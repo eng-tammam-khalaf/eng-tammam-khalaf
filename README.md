@@ -4,12 +4,6 @@
 
 **أحوّل العمل اليومي المتعب إلى برمجيات سهلة، بمساعدة الذكاء الاصطناعي.**
 
-🛒 **للمتاجر:** متجر إلكتروني ونقطة بيع بمخزون واحد وفواتير واحدة.
-
-🎓 **للمدارس:** بوابة تعليم واختبارات تُصحَّح آلياً، ونتائج يفهمها المعلم وولي الأمر.
-
-📱 **وأهتم بتطبيقات الجوال:** أندرويد باستخدام Flutter، إلى جانب برامج ويندوز وتطبيقات الويب.
-
 ### منشور الآن: CalendarDesk
 
 تقويم عربي لويندوز يضع معلَم مدينتك خلف أيقوناتك، مع التاريخ الهجري ومواقيت الصلاة ومهام يومك.
@@ -25,12 +19,6 @@
 # Eng. Tammam Khalaf
 
 **I turn tedious daily work into simple software, with the help of AI.**
-
-🛒 **For shops:** an online store and point of sale sharing one inventory and one set of invoices.
-
-🎓 **For schools:** a learning portal with auto-graded tests, and results that teachers and parents can understand.
-
-📱 **Also into mobile:** Android apps with Flutter, alongside Windows software and web apps.
 
 ### Out now: CalendarDesk
 
