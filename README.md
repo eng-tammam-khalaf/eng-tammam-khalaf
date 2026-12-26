@@ -4,12 +4,14 @@
 
 **مطوّر برمجيات، أبني أنظمة تعمل فعلاً وتخدم أصحابها، بقوة الذكاء الاصطناعي.**
 
-أركّز على التجارة الإلكترونية ونقاط البيع: من أول نقرة في المتجر إلى آخر فاتورة على الكاشير.
+أركّز على مجالين: **التجارة الإلكترونية ونقاط البيع**، من أول نقرة في المتجر إلى آخر فاتورة على الكاشير، و**التعليم والتقييم الإلكتروني**، من أول درس إلى نتيجة الاختبار.
 
 - 🛒 **التجارة الإلكترونية:** متاجر سريعة وسهلة، من عرض المنتج إلى إتمام الطلب
 - 🧾 **نقاط البيع:** بيع وفواتير ومخزون في نظام واحد
+- 🎓 **بوابات التعليم الإلكتروني:** دروس ومواد وواجبات ومتابعة للطلاب في مكان واحد
+- 📝 **التقييم الإلكتروني:** اختبارات تُصحَّح آلياً وتقارير توضّح مستوى كل طالب
 - 🤖 **الذكاء الاصطناعي:** أدوات تختصر الوقت وتساعد على اتخاذ القرار
-- 📱 **تطبيقات الجوال:** أندرويد باستخدام Flutter
+- 💻 **التطبيقات:** ويندوز، وأندرويد باستخدام Flutter
 
 </div>
 
@@ -19,12 +21,14 @@
 
 **Software developer building systems that work and serve the people who use them, powered by AI.**
 
-My focus is e-commerce and point of sale: from the first click in the store to the last receipt at the counter.
+I focus on two fields: **e-commerce and point of sale**, from the first click in the store to the last receipt at the counter, and **e-learning and e-assessment**, from the first lesson to the exam result.
 
 - 🛒 **E-commerce:** fast, simple stores, from product page to completed order
 - 🧾 **Point of sale:** sales, invoices and inventory in one system
+- 🎓 **E-learning portals:** lessons, materials, assignments and student progress in one place
+- 📝 **E-assessment:** auto-graded tests and reports that show each student's level
 - 🤖 **AI:** tools that save time and support better decisions
-- 📱 **Mobile apps:** Android with Flutter
+- 💻 **Apps:** Windows, and Android with Flutter
 
 ---
 
